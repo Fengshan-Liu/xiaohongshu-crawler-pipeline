@@ -1,0 +1,15 @@
+[project]
+name = "redbookcrawler"
+version = "0.1.0"
+description = "A Xiaohongshu crawler pipeline with OCR, AI filtering, and MySQL ingestion"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.2.0",
+    "paddleocr==3.3.0",
+    "paddlepaddle==3.2.0",
+    "pillow>=11.0.0",
+    "playwright>=1.51.0",
+    "pymysql>=1.1.2",
+    "requests>=2.32.0",
+]
